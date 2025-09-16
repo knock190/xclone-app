@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Node / pnpm / npm / yarn
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Nuxt
+.nuxt/
+.output/
+dist/
+.cache/
+
+# Tests / Coverage
+coverage/
+
+# Env / Secrets
+.env
+.env.*
+!.env.sample
+
+# Prisma
+prisma/*.db
+prisma/migrations/
+
+# Docker
+docker-data/
